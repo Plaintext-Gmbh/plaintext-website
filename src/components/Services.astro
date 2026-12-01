@@ -3,6 +3,7 @@ import type { Lang } from '../i18n/strings';
 import { t, routes } from '../i18n/strings';
 import Section from './Section.astro';
 import Keywords from './Keywords.astro';
+import CalculatorTeaser from './CalculatorTeaser.astro';
 
 interface Props {
   lang: Lang;
@@ -34,4 +35,6 @@ const base = import.meta.env.BASE_URL;
       </article>
     ))}
   </div>
+
+  <CalculatorTeaser lang={lang} class="mt-5" />
 </Section>
