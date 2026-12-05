@@ -3,19 +3,22 @@ import type { Lang } from '../i18n/strings';
 import { t } from '../i18n/strings';
 import Hero from './Hero.astro';
 import Section from './Section.astro';
+import QrDownloads from './QrDownloads.astro';
+import ToolDisclaimer from './ToolDisclaimer.astro';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 const s = t(lang).qr;
-const repo = 'https://github.com/Plaintext-Gmbh/plaintext-qr-zahlteil';
-const readme = lang === 'de' ? `${repo}/blob/master/README.de.md` : `${repo}#readme`;
+const base = import.meta.env.BASE_URL;
 ---
 
 <Hero title={s.title} title2={s.subtitle} label={s.eyebrow} facts={[s.kicker]} body={s.body} />
 
 <Section id="features" label={s.featuresLabel}>
+  <img src={`${base}qr-zahlteil/screenshot.png`} alt={s.screenshotAlt} width="1068" height="780" loading="lazy"
+       class="mx-auto mb-10 w-full max-w-4xl rounded-xl border border-ink-100 shadow-lg" />
   <dl class="grid sm:grid-cols-2 gap-5">
     {s.bullets.map(([head, body]) => (
       <div class="panel">
@@ -27,17 +30,9 @@ const readme = lang === 'de' ? `${repo}/blob/master/README.de.md` : `${repo}#rea
 </Section>
 
 <Section id="download" label={s.downloadLabel} tone="grey" title={s.download}>
-  <div class="max-w-3xl mx-auto text-center">
-    <p class="flex flex-wrap justify-center gap-4">
-      {s.downloads.map(([platform, file]) => (
-        <a href={`${repo}/releases/latest/download/${file}`} class="btn">{platform}</a>
-      ))}
-    </p>
-    <p class="label mt-3">{s.downloadNote}</p>
-    <p class="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm">
-      <a href={repo} target="_blank" rel="noopener" class="link-arrow">{s.primary}</a>
-      <a href={readme} target="_blank" rel="noopener" class="link-arrow">{s.learnMore}</a>
-      <a href={`${repo}/releases`} target="_blank" rel="noopener" class="link-arrow">{s.allReleases}</a>
-    </p>
+  <div class="max-w-3xl mx-auto">
+    <QrDownloads lang={lang} />
   </div>
 </Section>
+
+<ToolDisclaimer lang={lang} />
