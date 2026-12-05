@@ -6,7 +6,7 @@ export const routes = {
   legacy: { de: 'legacy-migration/', en: 'en/legacy-migration/' },
   projectmind: { de: 'projectmind/', en: 'en/projectmind/' },
   qr: { de: 'qr-zahlteil/', en: 'en/qr-bill/' },
-  tools: { de: 'tools/', en: 'en/tools/' },
+  products: { de: 'produkte/', en: 'en/products/' },
   imprint: { de: 'impressum/', en: 'en/imprint/' },
   cv: { de: 'lebenslauf/', en: 'en/cv/' },
   demo: { de: 'demo/', en: 'en/demo/' },
@@ -24,7 +24,7 @@ const de = {
   nav: {
     projectmind: 'ProjectMind',
     qr: 'QR-Zahlteil',
-    tools: 'Tools',
+    products: 'Produkte',
     services: 'Angebot',
     legacy: 'Legacy-Migration',
     menu: 'Menü',
@@ -110,16 +110,18 @@ const de = {
     feedbackTitle: 'Rückmeldungen',
     feedback: 'Rückmeldungen, Feature-Wünsche und Sicherheitsbefunde bitte per E-Mail an',
   },
-  tools: {
+  products: {
     meta: {
-      title: 'Tools · Kostenlose Werkzeuge von Plaintext · Plaintext GmbH',
+      title: 'Produkte · Open Source von Plaintext · Plaintext GmbH',
       description:
-        'Kostenlose Open-Source-Werkzeuge der Plaintext GmbH: QR-Zahlteil für Windows, macOS und Linux und ProjectMind für AI-Coding-Agenten.',
+        'Open-Source-Produkte der Plaintext GmbH: QR-Zahlteil für Windows, macOS und Linux, das Anwendungs-Framework plaintext root mit Demo und ProjectMind für AI-Coding-Agenten.',
     },
-    eyebrow: 'Tools',
-    title: 'Kostenlose Werkzeuge',
+    eyebrow: 'Produkte',
+    title: 'Unsere Produkte',
     body: 'Was wir für unsere eigene Arbeit bauen, stellen wir als Open Source bereit. Gratis, ohne Anmeldung, Quellcode auf GitHub.',
     qrBody: 'Hängt Rechnungen als PDF oder Scan den Zahlteil der Schweizer QR-Rechnung an. Vollständig lokal, mit Texterkennung, für Windows, macOS und Linux.',
+    rootBody: 'Unser Anwendungs-Framework: Multi-Tenancy, Security, Menü-System, Admin-Module, Discovery. Die Basis unserer Kunden-Anwendungen, als Open Source unter MPL 2.0. In der Demo selbst ausprobieren.',
+    rootRepo: 'Zum Repository auf GitHub',
     pmBody: 'Read-only Architektur-Browser, der über das Model Context Protocol mit Coding-Agenten wie Claude Code zusammenspielt.',
     details: 'Mehr erfahren',
   },
@@ -436,7 +438,7 @@ const en: typeof de = {
   nav: {
     projectmind: 'ProjectMind',
     qr: 'QR bill',
-    tools: 'Tools',
+    products: 'Products',
     services: 'Services',
     legacy: 'Legacy migration',
     menu: 'Menu',
@@ -522,16 +524,18 @@ const en: typeof de = {
     feedbackTitle: 'Feedback',
     feedback: 'Please send feedback, feature requests and security findings by email to',
   },
-  tools: {
+  products: {
     meta: {
-      title: 'Tools · Free tools from Plaintext · Plaintext GmbH',
+      title: 'Products · Open source from Plaintext · Plaintext GmbH',
       description:
-        'Free open-source tools from Plaintext GmbH: QR-Zahlteil for Windows, macOS and Linux, and ProjectMind for AI coding agents.',
+        'Open-source products from Plaintext GmbH: QR-Zahlteil for Windows, macOS and Linux, the application framework plaintext root with demo, and ProjectMind for AI coding agents.',
     },
-    eyebrow: 'Tools',
-    title: 'Free tools',
+    eyebrow: 'Products',
+    title: 'Our products',
     body: 'What we build for our own work, we release as open source. Free, no sign-up, source code on GitHub.',
     qrBody: 'Appends the Swiss QR-bill payment part to invoices, PDF or scan. Fully offline, with text recognition, for Windows, macOS and Linux.',
+    rootBody: 'Our application framework: multi-tenancy, security, menu system, admin modules, discovery. The foundation of our customer apps, released as open source under MPL 2.0. Try it yourself in the demo.',
+    rootRepo: 'View the repository on GitHub',
     pmBody: 'Read-only architecture browser that pairs with coding agents such as Claude Code via the Model Context Protocol.',
     details: 'Learn more',
   },
