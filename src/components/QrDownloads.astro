@@ -1,0 +1,29 @@
+---
+// Drei Gratis-Downloads (latest-Links der GitHub-Releases) und die GitHub-Links; auf QR-Seite und Tools-Seite.
+import type { Lang } from '../i18n/strings';
+import { t } from '../i18n/strings';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t(lang).qr;
+const repo = 'https://github.com/Plaintext-Gmbh/plaintext-qr-zahlteil';
+const readme = lang === 'de' ? `${repo}/blob/master/README.de.md` : `${repo}#readme`;
+---
+
+<p class="flex flex-wrap justify-center gap-4">
+  {s.downloads.map(([platform, file]) => (
+    <a href={`${repo}/releases/latest/download/${file}`} class="btn flex-col !items-center !gap-0.5 min-w-[11rem]">
+      <span class="text-xs font-normal opacity-80">{s.free}</span>
+      <span>{platform}</span>
+    </a>
+  ))}
+</p>
+<p class="label mt-3 text-center">{s.downloadNote}</p>
+<p class="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm">
+  <a href={repo} target="_blank" rel="noopener" class="link-arrow">{s.primary}</a>
+  <a href={readme} target="_blank" rel="noopener" class="link-arrow">{s.learnMore}</a>
+  <a href={`${repo}/releases`} target="_blank" rel="noopener" class="link-arrow">{s.allReleases}</a>
+  <a href="https://github.com/Plaintext-Gmbh" target="_blank" rel="noopener" class="link-arrow">{s.account}</a>
+</p>

@@ -1,0 +1,18 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Tools from '../components/Tools.astro';
+import Footer from '../components/Footer.astro';
+import { t } from '../i18n/strings';
+
+const lang = 'de' as const;
+const meta = t(lang).tools.meta;
+---
+
+<Layout lang={lang} page="tools" title={meta.title} description={meta.description}>
+  <Nav lang={lang} page="tools" />
+  <main>
+    <Tools lang={lang} />
+  </main>
+  <Footer lang={lang} />
+</Layout>

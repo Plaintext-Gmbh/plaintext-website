@@ -1,0 +1,40 @@
+---
+// Übersicht der Gratis-Werkzeuge (Karte 2717): QR-Zahlteil mit Downloads, ProjectMind, Haftungsausschluss.
+import type { Lang } from '../i18n/strings';
+import { t, routes } from '../i18n/strings';
+import Section from './Section.astro';
+import QrDownloads from './QrDownloads.astro';
+import ToolDisclaimer from './ToolDisclaimer.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+const s = d.tools;
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="pt-16">
+  <Section id="tools" label={s.eyebrow} title={s.title} body={s.body}>
+    <div class="max-w-3xl mx-auto space-y-6">
+      <article class="panel">
+        <p class="label flex justify-between gap-4"><span class="text-ink-900">QR-Zahlteil</span><span>MPL-2.0</span></p>
+        <p class="mt-4 text-ink-500 leading-relaxed">{s.qrBody}</p>
+        <a href={`${base}${routes.qr[lang]}`}>
+          <img src={`${base}qr-zahlteil/screenshot.png`} alt={d.qr.screenshotAlt} width="1068" height="780" loading="lazy"
+               class="mt-6 w-full rounded-lg border border-ink-100" />
+        </a>
+        <div class="mt-6"><QrDownloads lang={lang} /></div>
+        <p class="mt-6 text-center"><a href={`${base}${routes.qr[lang]}`} class="link-arrow text-sm">{s.details}</a></p>
+      </article>
+      <article class="panel">
+        <p class="label flex justify-between gap-4"><span class="text-ink-900">ProjectMind</span><span>MPL-2.0</span></p>
+        <p class="mt-4 text-ink-500 leading-relaxed">{s.pmBody}</p>
+        <p class="mt-5"><a href={`${base}${routes.projectmind[lang]}`} class="link-arrow text-sm">{s.details}</a></p>
+      </article>
+    </div>
+  </Section>
+</div>
+
+<ToolDisclaimer lang={lang} />

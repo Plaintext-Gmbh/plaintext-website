@@ -1,0 +1,26 @@
+---
+// Haftungsausschluss und Rückmelde-Adresse der Gratis-Werkzeuge (Auftrag Daniel, Karte 2717).
+import type { Lang } from '../i18n/strings';
+import { t } from '../i18n/strings';
+import Section from './Section.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const d = t(lang);
+const s = d.qr;
+const mail = d.contact.button;
+---
+
+<Section id="disclaimer" label={s.disclaimerLabel} title={s.disclaimerTitle}>
+  <div class="max-w-3xl mx-auto panel">
+    <ul class="space-y-3 text-ink-500 leading-relaxed list-disc pl-5">
+      {s.disclaimer.map((p) => <li>{p}</li>)}
+    </ul>
+    <h3 class="mt-8 text-lg font-semibold tracking-tight">{s.feedbackTitle}</h3>
+    <p class="mt-2 text-ink-500 leading-relaxed">
+      {s.feedback} <a class="link-arrow" href={`mailto:${mail}?subject=QR-Zahlteil`}>{mail}</a>
+    </p>
+  </div>
+</Section>

@@ -18,6 +18,7 @@ const otherHref = `${base}${routes[page][otherLang]}`;
 const links = [
   { href: `${homeHref}#services`, label: s.services },
   { href: `${base}${routes.legacy[lang]}`, label: s.legacy, current: page === 'legacy' },
+  { href: `${base}${routes.tools[lang]}`, label: s.tools, current: page === 'tools' || page === 'qr' },
   { href: `${homeHref}#cases`, label: s.cases },
   { href: `${homeHref}#tech`, label: s.tech },
   { href: `${homeHref}#team`, label: s.team },
