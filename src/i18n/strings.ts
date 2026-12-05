@@ -79,7 +79,7 @@ const de = {
     eyebrow: 'Unser Werkzeug',
     kicker: 'Kostenlos · Open Source · MPL-2.0 · früher «QR-Zahlteil»',
     title: 'Plaintext QR-Rechnung',
-    subtitle: 'QR-Rechnung anhängen, ganz lokal.',
+    subtitle: 'Zahlteil anhängen, ganz lokal.',
     body: 'Rechnung als PDF oder Scan ins Fenster ziehen, die vorausgefüllten Felder prüfen, und es entsteht ein neues PDF mit dem Zahlteil der Schweizer QR-Rechnung als letzter Seite. Das Original bleibt unverändert.',
     bullets: [
       ['Vollständig lokal', 'Kein Netzzugriff, kein Upload, keine Telemetrie. Rechnungen mit Kundendaten verlassen Ihren Rechner nicht.'],
