@@ -1,5 +1,5 @@
 ---
-// Produktübersicht (Karte 2717, Entscheid Daniel): QR-Zahlteil mit Downloads, plaintext root mit Demo, ProjectMind.
+// Produktübersicht (Karte 2717, Entscheid Daniel): Plaintext QR-Rechnung (Karte 2719, früher QR-Zahlteil) mit Downloads, plaintext root mit Demo, ProjectMind.
 import type { Lang } from '../i18n/strings';
 import { t, routes } from '../i18n/strings';
 import { demo } from '../i18n/demo';
@@ -20,10 +20,10 @@ const base = import.meta.env.BASE_URL;
   <Section id="products" label={s.eyebrow} title={s.title} body={s.body}>
     <div class="max-w-3xl mx-auto space-y-6">
       <article class="panel">
-        <p class="label flex justify-between gap-4"><span class="text-ink-900">QR-Zahlteil</span><span>MPL-2.0</span></p>
+        <p class="label flex justify-between gap-4"><span class="text-ink-900">{d.qr.title}</span><span>MPL-2.0</span></p>
         <p class="mt-4 text-ink-500 leading-relaxed">{s.qrBody}</p>
         <a href={`${base}${routes.qr[lang]}`}>
-          <img src={`${base}qr-zahlteil/screenshot.png`} alt={d.qr.screenshotAlt} width="1068" height="780" loading="lazy"
+          <img src={`${base}qr-rechnung/screenshot.png`} alt={d.qr.screenshotAlt} width="1068" height="783" loading="lazy"
                class="mt-6 w-full rounded-lg border border-ink-100" />
         </a>
         <div class="mt-6"><QrDownloads lang={lang} /></div>
