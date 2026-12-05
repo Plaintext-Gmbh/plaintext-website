@@ -13,6 +13,12 @@ const site = process.env.ASTRO_SITE || undefined;
 export default defineConfig({
   base,
   site,
+  // Karte 2719: neuer Name «Plaintext QR-Rechnung»; alte Adressen leiten weiter (statische Seite mit refresh + canonical)
+  redirects: {
+    '/qr-zahlteil/': `${base}qr-rechnung/`,
+    '/slipper/': `${base}qr-rechnung/`,
+    '/en/slipper/': `${base}en/qr-bill/`,
+  },
   vite: {
     plugins: [tailwindcss()]
   }
