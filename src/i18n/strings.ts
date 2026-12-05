@@ -5,6 +5,7 @@ export const routes = {
   home: { de: '', en: 'en/' },
   legacy: { de: 'legacy-migration/', en: 'en/legacy-migration/' },
   projectmind: { de: 'projectmind/', en: 'en/projectmind/' },
+  qr: { de: 'qr-zahlteil/', en: 'en/qr-bill/' },
   imprint: { de: 'impressum/', en: 'en/imprint/' },
   cv: { de: 'lebenslauf/', en: 'en/cv/' },
   demo: { de: 'demo/', en: 'en/demo/' },
@@ -21,6 +22,7 @@ const de = {
   },
   nav: {
     projectmind: 'ProjectMind',
+    qr: 'QR-Zahlteil',
     services: 'Angebot',
     legacy: 'Legacy-Migration',
     menu: 'Menü',
@@ -63,6 +65,36 @@ const de = {
     copied: 'kopiert ✓',
     learnMore: 'Mehr im Repo',
     diagramAria: 'Schematische Darstellung einer Codebasis als Knotengraph',
+  },
+  qr: {
+    meta: {
+      title: 'QR-Zahlteil · QR-Rechnung an jede Rechnung anhängen · Plaintext GmbH',
+      description:
+        'Kostenloses Desktop-Programm für Windows, macOS und Linux: hängt Rechnungen als PDF oder Scan den Zahlteil der Schweizer QR-Rechnung an. Vollständig lokal, mit Texterkennung. Open Source unter MPL-2.0.',
+    },
+    featuresLabel: 'Funktionen',
+    downloadLabel: 'Herunterladen',
+    eyebrow: 'Unser Werkzeug',
+    kicker: 'Kostenlos · Open Source · MPL-2.0',
+    title: 'QR-Zahlteil',
+    subtitle: 'QR-Rechnung anhängen, ganz lokal.',
+    body: 'Rechnung als PDF oder Scan ins Fenster ziehen, die vorausgefüllten Felder prüfen, und es entsteht ein neues PDF mit dem Zahlteil der Schweizer QR-Rechnung als letzter Seite. Das Original bleibt unverändert.',
+    bullets: [
+      ['Vollständig lokal', 'Kein Netzzugriff, kein Upload, keine Telemetrie. Rechnungen mit Kundendaten verlassen Ihren Rechner nicht.'],
+      ['Auch für Scans', 'Eingebaute Texterkennung für gescannte PDFs und Bilder, auf Deutsch, Französisch und Italienisch.'],
+      ['Jedes Feld prüfbar', 'Konto, Empfänger, Betrag, Währung, Zahlungspflichtiger, Referenz und Mitteilung vorausgefüllt, korrigierbar und nach SIX-Standard geprüft.'],
+      ['Ohne Installation', 'Entpacken und starten, kein separates Java nötig. Für Windows, macOS und Linux.'],
+    ],
+    download: 'Neueste Version herunterladen',
+    downloadNote: 'Nicht signiert: unter Windows «Weitere Informationen» → «Trotzdem ausführen», unter macOS beim ersten Start Rechtsklick → «Öffnen».',
+    downloads: [
+      ['Windows', 'QR-Zahlteil-windows-x64.zip'],
+      ['macOS (Apple Silicon)', 'QR-Zahlteil-macos-arm64.dmg'],
+      ['Linux', 'QR-Zahlteil-linux-x64.tar.gz'],
+    ],
+    primary: 'Auf GitHub ansehen',
+    learnMore: 'Anleitung im Repo',
+    allReleases: 'Alle Versionen',
   },
   others: {
     eyebrow: 'Auch von uns',
@@ -376,6 +408,7 @@ const en: typeof de = {
   },
   nav: {
     projectmind: 'ProjectMind',
+    qr: 'QR bill',
     services: 'Services',
     legacy: 'Legacy migration',
     menu: 'Menu',
@@ -418,6 +451,36 @@ const en: typeof de = {
     copied: 'copied ✓',
     learnMore: 'More in the repo',
     diagramAria: 'Schematic of a codebase as a node graph',
+  },
+  qr: {
+    meta: {
+      title: 'QR-Zahlteil · Add a Swiss QR bill to any invoice · Plaintext GmbH',
+      description:
+        'Free desktop app for Windows, macOS and Linux: appends the Swiss QR-bill payment part to invoices, PDF or scan. Fully offline, with text recognition. Open source under MPL-2.0.',
+    },
+    featuresLabel: 'Features',
+    downloadLabel: 'Download',
+    eyebrow: 'Our tool',
+    kicker: 'Free · Open source · MPL-2.0',
+    title: 'QR-Zahlteil',
+    subtitle: 'Add the QR bill, fully offline.',
+    body: 'Drop an invoice, PDF or scan, into the window, check the pre-filled fields, and get a new PDF with the Swiss QR-bill payment part as its last page. The original stays untouched.',
+    bullets: [
+      ['Fully local', 'No network access, no upload, no telemetry. Invoices with customer data never leave your computer.'],
+      ['Scans too', 'Built-in text recognition for scanned PDFs and images, in German, French and Italian.'],
+      ['Every field checked', 'Account, payee, amount, currency, payer, reference and message pre-filled, editable and validated against the SIX standard.'],
+      ['No installation', 'Unpack and start, no separate Java needed. For Windows, macOS and Linux.'],
+    ],
+    download: 'Download the latest version',
+    downloadNote: 'Not code-signed: on Windows choose "More info" → "Run anyway", on macOS right-click → "Open" the first time.',
+    downloads: [
+      ['Windows', 'QR-Zahlteil-windows-x64.zip'],
+      ['macOS (Apple silicon)', 'QR-Zahlteil-macos-arm64.dmg'],
+      ['Linux', 'QR-Zahlteil-linux-x64.tar.gz'],
+    ],
+    primary: 'View on GitHub',
+    learnMore: 'Guide in the repo',
+    allReleases: 'All versions',
   },
   others: {
     eyebrow: 'Also from us',

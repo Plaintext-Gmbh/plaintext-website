@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import QrZahlteil from '../components/QrZahlteil.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import { t } from '../i18n/strings';
+
+const lang = 'de' as const;
+const meta = t(lang).qr.meta;
+---
+
+<Layout lang={lang} page="qr" title={meta.title} description={meta.description}>
+  <Nav lang={lang} page="qr" />
+  <main>
+    <QrZahlteil lang={lang} />
+    <Contact lang={lang} />
+  </main>
+  <Footer lang={lang} />
+</Layout>
