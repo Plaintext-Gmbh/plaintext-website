@@ -2,6 +2,7 @@
 // Drei Gratis-Downloads (latest-Links der GitHub-Releases) und die GitHub-Links; auf QR-Seite und Tools-Seite.
 import type { Lang } from '../i18n/strings';
 import { t } from '../i18n/strings';
+import CopyCommand from './CopyCommand.astro';
 
 interface Props {
   lang: Lang;
@@ -9,6 +10,8 @@ interface Props {
 const { lang } = Astro.props;
 const s = t(lang).qr;
 const repo = 'https://github.com/Plaintext-Gmbh/plaintext-qr-rechnung';
+// curl setzt kein Quarantäne-Attribut: so startet die unbeglaubigte Mac-App ohne Gatekeeper-Dialog (Karte 2733)
+const macCmd = `curl -fsSL ${repo}/releases/latest/download/install-mac.sh | sh`;
 const readme = lang === 'de' ? `${repo}/blob/master/README.de.md` : `${repo}#readme`;
 ---
 
@@ -21,6 +24,9 @@ const readme = lang === 'de' ? `${repo}/blob/master/README.de.md` : `${repo}#rea
   ))}
 </p>
 <p class="label mt-3 text-center">{s.downloadNote}</p>
+<p class="mt-8 text-center font-semibold">{s.macInstall}</p>
+<div class="mt-3"><CopyCommand cmd={macCmd} label={s.copy} copied={s.copied} /></div>
+<p class="label mt-3 text-center">{s.macInstallNote}</p>
 <p class="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm">
   <a href={repo} target="_blank" rel="noopener" class="link-arrow">{s.primary}</a>
   <a href={readme} target="_blank" rel="noopener" class="link-arrow">{s.learnMore}</a>
