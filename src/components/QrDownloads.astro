@@ -10,7 +10,7 @@ interface Props {
 const { lang } = Astro.props;
 const s = t(lang).qr;
 const repo = 'https://github.com/Plaintext-Gmbh/plaintext-qr-rechnung';
-// curl setzt kein Quarantäne-Attribut: so startet die unbeglaubigte Mac-App ohne Gatekeeper-Dialog (Karte 2733)
+// Installation und Update per Terminal (Karten 2733, 2740; die App ist seit 2.4.2 beglaubigt)
 const macCmd = `curl -fsSL ${repo}/releases/latest/download/install-mac.sh | sh`;
 const readme = lang === 'de' ? `${repo}/blob/master/README.de.md` : `${repo}#readme`;
 ---
