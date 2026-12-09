@@ -1,0 +1,4 @@
+# Karte 2838: Spassseite, öffentlich, aber nicht in Suchmaschinen.
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex"
+</IfModule>
