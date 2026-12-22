@@ -86,6 +86,24 @@ section[id] {
     color: var(--color-ink-500);
   }
 
+  /* Abschnittskopf als Link auf den eigenen Anker; das Zeichen ist absolut
+     gesetzt, damit der zentrierte Text beim Darüberfahren nicht springt. */
+  .anchor {
+    display: block;
+    width: fit-content;
+    margin-inline: auto;
+  }
+  .anchor .label::after {
+    content: '#' / '';
+    position: absolute;
+    margin-left: 0.5em;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+  }
+  .anchor:is(:hover, :focus-visible) .label::after {
+    opacity: 1;
+  }
+
   /* Farbige Flächen: die Farbvariablen werden im Bereich umgedreht, damit
      Text, Linien und Akzent ohne eigene Klassen lesbar bleiben. */
   .tone-grey {
