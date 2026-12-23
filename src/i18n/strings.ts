@@ -118,7 +118,7 @@ const de = {
     meta: {
       title: 'Produkte · Plaintext GmbH',
       description:
-        'Software der Plaintext GmbH: Lösung für die Feuerwehr, Plaintext Präsentationen, das Framework plaintext-root, ProjectMind und Plaintext QR-Rechnung.',
+        'Software der Plaintext GmbH: Lösungen für Feuerwehr und Schülerturnier, Plaintext Präsentationen, das Framework plaintext-root, ProjectMind und Plaintext QR-Rechnung.',
     },
     eyebrow: 'Produkte',
     title: 'Unsere Produkte',
@@ -136,7 +136,7 @@ const de = {
         name: 'Schülerturnier',
         note: 'Demo mit erfundenen Daten',
         body: 'Vom Anmelden der Mannschaften bis zur Rangliste. Spielplan und Resultate erscheinen laufend auf der Turnier-Webseite.',
-        alt: 'Spielplan der Schülerturnier-Demo',
+        alt: 'Tabellen der Gruppenspiele in der Schülerturnier-Demo',
         action: 'Demo öffnen',
       },
       slides: {
@@ -580,7 +580,7 @@ const en: typeof de = {
     meta: {
       title: 'Products · Plaintext GmbH',
       description:
-        'Software from Plaintext GmbH: a solution for fire brigades, Plaintext Presentations, the plaintext-root framework, ProjectMind and Plaintext QR-Bill.',
+        'Software from Plaintext GmbH: solutions for fire brigades and school tournaments, Plaintext Presentations, the plaintext-root framework, ProjectMind and Plaintext QR-Bill.',
     },
     eyebrow: 'Products',
     title: 'Our products',
@@ -598,7 +598,7 @@ const en: typeof de = {
         name: 'School tournament',
         note: 'Demo with made-up data',
         body: 'From team registration to the final ranking. Schedule and results appear on the tournament website as they come in.',
-        alt: 'Match schedule in the school tournament demo',
+        alt: 'Group standings in the school tournament demo',
         action: 'Open the demo',
       },
       slides: {

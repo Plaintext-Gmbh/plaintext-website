@@ -16,7 +16,7 @@ const base = import.meta.env.BASE_URL;
 // Bilder: public/produkte/<img>.webp, 640 x 400
 const tiles = [
   { ...i.feuerwehr, img: 'feuerwehr', href: `https://feuerwehr.plaintext.ch/login.html?lang=${lang}` },
-  // Karte 3095: Kachel i.turnier hier einfügen, sobald Adresse und Bild der Turnier-Demo da sind
+  { ...i.turnier, img: 'schuelerturnier', href: `https://turnier.plaintext.ch/login.html?lang=${lang}` },
   { ...i.slides, img: 'praesentationen', href: `https://slides.plaintext.ch/?lang=${lang}` },
   { ...i.root, img: 'plaintext-root', href: `${base}${routes.demo[lang]}`, repoHref: 'https://github.com/Plaintext-Gmbh/plaintext-root' },
   { ...i.projectmind, img: 'projectmind', href: `${base}${routes.projectmind[lang]}` },
