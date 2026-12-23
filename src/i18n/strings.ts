@@ -107,7 +107,7 @@ const de = {
     disclaimerLabel: 'Haftungsausschluss',
     disclaimerTitle: 'Open Source, «as is», nach best effort gepflegt',
     disclaimer: [
-      'Plaintext QR-Rechnung wird kostenlos und «as is» bereitgestellt, ohne jede Gewähr für Richtigkeit, Vollständigkeit oder Eignung für einen bestimmten Zweck.',
+      'Plaintext QR-Rechnung ist frei nutzbar und wird «as is» bereitgestellt, ohne jede Gewähr für Richtigkeit, Vollständigkeit oder Eignung für einen bestimmten Zweck.',
       'Jegliche Haftung für Schäden, die aus der Benutzung oder der Nichtbenutzbarkeit entstehen, ist ausgeschlossen, soweit gesetzlich zulässig. Prüfen Sie jeden Zahlteil vor dem Versand.',
       'Das Programm wird nach best effort gepflegt; es gibt keinen Anspruch auf Support, Fehlerbehebung oder neue Versionen.',
     ],
@@ -227,7 +227,7 @@ const de = {
     teaser: {
       kicker: 'Preisrechner',
       title: 'Was kostet die Migration Ihrer Applikation?',
-      body: 'Ein paar Kennzahlen eingeben und in einer Minute einen Richtpreis erhalten, danach direkt einen kostenlosen POC anfragen.',
+      body: 'Ein paar Kennzahlen eingeben und in einer Minute einen Richtpreis erhalten, danach direkt einen frei nutzbaren POC anfragen.',
       link: 'Zum Preisrechner',
     },
   },
@@ -569,7 +569,7 @@ const en: typeof de = {
     disclaimerLabel: 'Disclaimer',
     disclaimerTitle: 'Open source, "as is", maintained on a best-effort basis',
     disclaimer: [
-      'Plaintext QR-Bill is provided free of charge and "as is", without any warranty of correctness, completeness or fitness for a particular purpose.',
+      'Plaintext QR-Bill is free to use and provided "as is", without any warranty of correctness, completeness or fitness for a particular purpose.',
       'Any liability for damage arising from the use of, or inability to use, the software is excluded to the extent permitted by law. Check every payment part before sending it.',
       'The software is maintained on a best-effort basis; there is no entitlement to support, bug fixes or new versions.',
     ],
