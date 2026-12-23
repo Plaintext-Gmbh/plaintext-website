@@ -4,8 +4,8 @@ import type { Lang } from './strings';
 export const demoFacts = {
   live: 'https://demo.plaintext.ch/',
   repo: 'https://github.com/Plaintext-Gmbh/plaintext-demo',
-  rootRepo: 'https://github.com/Plaintext-Gmbh/plaintext-root-v2',
-  rootDocs: 'https://github.com/Plaintext-Gmbh/plaintext-root-v2/blob/master/docs/GETTING_STARTED.md',
+  rootRepo: 'https://github.com/Plaintext-Gmbh/plaintext-root',
+  rootDocs: 'https://github.com/Plaintext-Gmbh/plaintext-root/blob/master/docs/GETTING_STARTED.md',
   packages: 'https://github.com/orgs/Plaintext-Gmbh/packages?repo_name=plaintext-mvn',
   startCmd: 'curl -fsSL https://plaintext.ch/demo.sh | sh',
   dependency: `<repository>

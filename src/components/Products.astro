@@ -1,11 +1,8 @@
 ---
-// Produktübersicht (Karte 2717, Entscheid Daniel): Plaintext QR-Rechnung (Karte 2719, früher QR-Zahlteil) mit Downloads, plaintext root mit Demo, ProjectMind.
+// Produktübersicht (Karte 3094): gleichwertige Kacheln mit Bild, Hauptknopf und Kontakt.
 import type { Lang } from '../i18n/strings';
 import { t, routes } from '../i18n/strings';
-import { demo } from '../i18n/demo';
 import Section from './Section.astro';
-import QrDownloads from './QrDownloads.astro';
-import ToolDisclaimer from './ToolDisclaimer.astro';
 
 interface Props {
   lang: Lang;
@@ -13,37 +10,43 @@ interface Props {
 const { lang } = Astro.props;
 const d = t(lang);
 const s = d.products;
+const i = s.items;
 const base = import.meta.env.BASE_URL;
+
+// Bilder: public/produkte/<img>.webp, 640 x 400
+const tiles = [
+  { ...i.feuerwehr, img: 'feuerwehr', href: `https://feuerwehr.plaintext.ch/login.html?lang=${lang}` },
+  // Karte 3095: Kachel i.turnier hier einfügen, sobald Adresse und Bild der Turnier-Demo da sind
+  { ...i.slides, img: 'praesentationen', href: `https://slides.plaintext.ch/?lang=${lang}` },
+  { ...i.root, img: 'plaintext-root', href: `${base}${routes.demo[lang]}`, repoHref: 'https://github.com/Plaintext-Gmbh/plaintext-root' },
+  { ...i.projectmind, img: 'projectmind', href: `${base}${routes.projectmind[lang]}` },
+  { ...i.qr, img: 'qr-rechnung', href: `${base}${routes.qr[lang]}` },
+];
+const ext = (href: string) => (href.startsWith('https://') ? { target: '_blank', rel: 'noopener' } : {});
 ---
 
 <div class="pt-16">
   <Section id="products" label={s.eyebrow} title={s.title} body={s.body}>
-    <div class="max-w-3xl mx-auto space-y-6">
-      <article class="panel">
-        <p class="label flex justify-between gap-4"><span class="text-ink-900">{d.qr.title}</span><span>MPL-2.0</span></p>
-        <p class="mt-4 text-ink-500 leading-relaxed">{s.qrBody}</p>
-        <a href={`${base}${routes.qr[lang]}`}>
-          <img src={`${base}qr-rechnung/screenshot.png`} alt={d.qr.screenshotAlt} width="1068" height="783" loading="lazy"
-               class="mt-6 w-full rounded-lg border border-ink-100" />
-        </a>
-        <div class="mt-6"><QrDownloads lang={lang} /></div>
-        <p class="mt-6 text-center"><a href={`${base}${routes.qr[lang]}`} class="link-arrow text-sm">{s.details}</a></p>
-      </article>
-      <article class="panel">
-        <p class="label flex justify-between gap-4"><span class="text-ink-900">plaintext root</span><span>MPL-2.0</span></p>
-        <p class="mt-4 text-ink-500 leading-relaxed">{s.rootBody}</p>
-        <p class="mt-5 flex flex-wrap items-center gap-x-8 gap-y-3">
-          <a href={`${base}${routes.demo[lang]}`} class="btn">{demo(lang).teaser}</a>
-          <a href="https://github.com/Plaintext-Gmbh/plaintext-root-v2" target="_blank" rel="noopener" class="link-arrow text-sm">{s.rootRepo}</a>
-        </p>
-      </article>
-      <article class="panel">
-        <p class="label flex justify-between gap-4"><span class="text-ink-900">ProjectMind</span><span>MPL-2.0</span></p>
-        <p class="mt-4 text-ink-500 leading-relaxed">{s.pmBody}</p>
-        <p class="mt-5"><a href={`${base}${routes.projectmind[lang]}`} class="link-arrow text-sm">{s.details}</a></p>
-      </article>
-    </div>
+    <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {tiles.map((p) => (
+        <li class="panel !p-0 border border-ink-100 overflow-hidden flex flex-col">
+          <img src={`${base}produkte/${p.img}.webp`} alt={p.alt} width="640" height="400" loading="lazy" decoding="async"
+               class="w-full border-b border-ink-100" />
+          <div class="p-6 flex flex-col flex-1">
+            <h3 class="text-lg font-semibold tracking-tight">{p.name}</h3>
+            <p class="label">{p.note}</p>
+            <p class="mt-3 text-ink-500 leading-relaxed">{p.body}</p>
+            {'repoHref' in p && (
+              <p class="mt-3"><a href={p.repoHref} {...ext(p.repoHref)} class="link-arrow text-sm">{p.repo}</a></p>
+            )}
+            <p class="mt-auto pt-5 flex flex-wrap items-center gap-x-3 gap-y-3">
+              <a href={p.href} {...ext(p.href)} class="btn" aria-label={`${p.action}: ${p.name}`}>{p.action}</a>
+              <a href={`mailto:${d.contact.button}?subject=${encodeURIComponent(p.name)}`} class="link-arrow text-sm"
+                 aria-label={`${s.contact}: ${p.name}`}>{s.contact}</a>
+            </p>
+          </div>
+        </li>
+      ))}
+    </ul>
   </Section>
 </div>
-
-<ToolDisclaimer lang={lang} />
