@@ -689,7 +689,7 @@ const en: typeof de = {
     teaser: {
       kicker: 'Price calculator',
       title: 'What does migrating your application cost?',
-      body: 'Enter a few key figures and get an indicative price in a minute, then request a free POC.',
+      body: 'Enter a few key figures and get an indicative price in a minute, then request a freely usable POC.',
       link: 'Open the price calculator',
     },
   },
