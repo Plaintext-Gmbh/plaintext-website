@@ -72,12 +72,12 @@ const de = {
     meta: {
       title: 'Plaintext QR-Rechnung · Zahlteil an jede Rechnung anhängen · Plaintext GmbH',
       description:
-        'Kostenloses Desktop-Programm für Windows, macOS und Linux: hängt Rechnungen als PDF oder Scan den Zahlteil der Schweizer QR-Rechnung an. Vollständig lokal, mit Texterkennung. Open Source unter MPL-2.0.',
+        'Desktop-Programm für Windows, macOS und Linux, Open Source und frei nutzbar: hängt Rechnungen als PDF oder Scan den Zahlteil der Schweizer QR-Rechnung an. Vollständig lokal, mit Texterkennung. Lizenz MPL-2.0.',
     },
     featuresLabel: 'Funktionen',
     downloadLabel: 'Herunterladen',
     eyebrow: 'Unser Werkzeug',
-    kicker: 'Kostenlos · Open Source · MPL-2.0 · früher «QR-Zahlteil»',
+    kicker: 'Open Source · frei nutzbar · MPL-2.0 · früher «QR-Zahlteil»',
     title: 'Plaintext QR-Rechnung',
     subtitle: 'Zahlteil anhängen, ganz lokal.',
     body: 'Rechnung als PDF oder Scan ins Fenster ziehen, die vorausgefüllten Felder prüfen, und es entsteht ein neues PDF mit dem Zahlteil der Schweizer QR-Rechnung als letzter Seite. Das Original bleibt unverändert.',
@@ -102,10 +102,10 @@ const de = {
     learnMore: 'Anleitung im Repo',
     allReleases: 'Alle Versionen',
     account: 'Alle Plaintext-Projekte auf GitHub',
-    free: 'Gratis-Download',
+    free: 'Herunterladen für',
     screenshotAlt: 'Fenster von Plaintext QR-Rechnung: Rechnung hineinziehen, Felder prüfen, PDF mit Zahlteil erzeugen',
     disclaimerLabel: 'Haftungsausschluss',
-    disclaimerTitle: 'Gratis, «as is», nach best effort gepflegt',
+    disclaimerTitle: 'Open Source, «as is», nach best effort gepflegt',
     disclaimer: [
       'Plaintext QR-Rechnung wird kostenlos und «as is» bereitgestellt, ohne jede Gewähr für Richtigkeit, Vollständigkeit oder Eignung für einen bestimmten Zweck.',
       'Jegliche Haftung für Schäden, die aus der Benutzung oder der Nichtbenutzbarkeit entstehen, ist ausgeschlossen, soweit gesetzlich zulässig. Prüfen Sie jeden Zahlteil vor dem Versand.',
@@ -163,7 +163,7 @@ const de = {
       },
       qr: {
         name: 'Plaintext QR-Rechnung',
-        note: 'Gratis, Open Source (MPL 2.0)',
+        note: 'Open Source, frei nutzbar',
         body: 'Hängt Ihrer Rechnung den Schweizer Zahlteil an, ganz lokal auf Ihrem Rechner. Für Windows, macOS und Linux.',
         alt: 'Fenster von Plaintext QR-Rechnung mit ausgefüllten Beispielfeldern',
         action: 'Download',
@@ -534,12 +534,12 @@ const en: typeof de = {
     meta: {
       title: 'Plaintext QR-Bill · Add a Swiss QR bill to any invoice · Plaintext GmbH',
       description:
-        'Free desktop app for Windows, macOS and Linux: appends the Swiss QR-bill payment part to invoices, PDF or scan. Fully offline, with text recognition. Open source under MPL-2.0.',
+        'Desktop app for Windows, macOS and Linux, open source and free to use: appends the Swiss QR-bill payment part to invoices, PDF or scan. Fully offline, with text recognition. Licensed under MPL-2.0.',
     },
     featuresLabel: 'Features',
     downloadLabel: 'Download',
     eyebrow: 'Our tool',
-    kicker: 'Free · Open source · MPL-2.0 · formerly “QR-Zahlteil”',
+    kicker: 'Open source · free to use · MPL-2.0 · formerly “QR-Zahlteil”',
     title: 'Plaintext QR-Bill',
     subtitle: 'Add the QR bill, fully offline.',
     body: 'Drop an invoice, PDF or scan, into the window, check the pre-filled fields, and get a new PDF with the Swiss QR-bill payment part as its last page. The original stays untouched.',
@@ -564,10 +564,10 @@ const en: typeof de = {
     learnMore: 'Guide in the repo',
     allReleases: 'All versions',
     account: 'All Plaintext projects on GitHub',
-    free: 'Free download',
+    free: 'Download for',
     screenshotAlt: 'Plaintext QR-Bill window: drop an invoice, check the fields, create the PDF with payment part',
     disclaimerLabel: 'Disclaimer',
-    disclaimerTitle: 'Free, "as is", maintained on a best-effort basis',
+    disclaimerTitle: 'Open source, "as is", maintained on a best-effort basis',
     disclaimer: [
       'Plaintext QR-Bill is provided free of charge and "as is", without any warranty of correctness, completeness or fitness for a particular purpose.',
       'Any liability for damage arising from the use of, or inability to use, the software is excluded to the extent permitted by law. Check every payment part before sending it.',
@@ -625,7 +625,7 @@ const en: typeof de = {
       },
       qr: {
         name: 'Plaintext QR-Bill',
-        note: 'Free, open source (MPL 2.0)',
+        note: 'Open source, free to use',
         body: 'Adds the Swiss payment part to your invoice, entirely on your own computer. For Windows, macOS and Linux.',
         alt: 'Plaintext QR-Bill window with sample data filled in',
         action: 'Download',
