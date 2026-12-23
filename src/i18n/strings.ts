@@ -118,7 +118,7 @@ const de = {
     meta: {
       title: 'Produkte · Plaintext GmbH',
       description:
-        'Software der Plaintext GmbH: Lösungen für Feuerwehr und Schülerturnier, Plaintext Präsentationen, das Framework plaintext-root, ProjectMind und Plaintext QR-Rechnung.',
+        'Software der Plaintext GmbH: Lösung für die Feuerwehr, Plaintext Präsentationen, das Framework plaintext-root, ProjectMind und Plaintext QR-Rechnung.',
     },
     eyebrow: 'Produkte',
     title: 'Unsere Produkte',
@@ -143,7 +143,7 @@ const de = {
         name: 'Plaintext Präsentationen',
         note: 'Beta',
         body: 'Ihr KI-Agent schreibt die Folien, Plaintext zeigt sie. Speichern, vortragen und mit einem Link teilen.',
-        alt: 'Titelfolie aus Plaintext Präsentationen',
+        alt: 'Folie mit neun Schritten aus Plaintext Präsentationen',
         action: 'Jetzt öffnen',
       },
       root: {
@@ -158,7 +158,7 @@ const de = {
         name: 'ProjectMind',
         note: 'Open Source (MPL 2.0)',
         body: 'Zeigt die Architektur Ihrer Codebasis und führt Schritt für Schritt durch den Code. Arbeitet mit Coding-Agenten wie Claude Code zusammen.',
-        alt: 'ProjectMind erklärt eine Codestelle Schritt für Schritt',
+        alt: 'Architektur-Ansicht in ProjectMind mit den Modulen einer Anwendung',
         action: 'Mehr erfahren',
       },
       qr: {
@@ -580,7 +580,7 @@ const en: typeof de = {
     meta: {
       title: 'Products · Plaintext GmbH',
       description:
-        'Software from Plaintext GmbH: solutions for fire brigades and school tournaments, Plaintext Presentations, the plaintext-root framework, ProjectMind and Plaintext QR-Bill.',
+        'Software from Plaintext GmbH: a solution for fire brigades, Plaintext Presentations, the plaintext-root framework, ProjectMind and Plaintext QR-Bill.',
     },
     eyebrow: 'Products',
     title: 'Our products',
@@ -605,7 +605,7 @@ const en: typeof de = {
         name: 'Plaintext Presentations',
         note: 'Beta',
         body: 'Your AI agent writes the slides, Plaintext shows them. Save them, present them and share them with a link.',
-        alt: 'Title slide from Plaintext Presentations',
+        alt: 'Slide with nine steps from Plaintext Presentations',
         action: 'Open now',
       },
       root: {
@@ -620,7 +620,7 @@ const en: typeof de = {
         name: 'ProjectMind',
         note: 'Open source (MPL 2.0)',
         body: 'Shows the architecture of your codebase and walks you through the code step by step. Works with coding agents such as Claude Code.',
-        alt: 'ProjectMind explaining a piece of code step by step',
+        alt: 'Architecture view in ProjectMind showing the modules of an application',
         action: 'Learn more',
       },
       qr: {
