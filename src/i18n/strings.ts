@@ -8,6 +8,10 @@ export const routes = {
   qr: { de: 'qr-rechnung/', en: 'en/qr-bill/' },
   products: { de: 'produkte/', en: 'en/products/' },
   imprint: { de: 'impressum/', en: 'en/imprint/' },
+  privacy: { de: 'datenschutz/', en: 'en/privacy/' },
+  appPrivacy: { de: 'app/datenschutz/', en: 'en/app/privacy/' },
+  accountPrivacy: { de: 'konto/datenschutz/', en: 'en/account/privacy/' },
+  sprachePrivacy: { de: 'sprache/datenschutz/', en: 'en/sprache/privacy/' },
   cv: { de: 'lebenslauf/', en: 'en/cv/' },
   demo: { de: 'demo/', en: 'en/demo/' },
   calculator: { de: 'preisrechner/', en: 'en/price-calculator/' },
@@ -421,6 +425,7 @@ const de = {
   footer: {
     impressum: 'Plaintext GmbH · CHE-488.786.867',
     imprintLabel: 'Impressum',
+    privacyLabel: 'Datenschutz',
     claim: 'Software-Architektur, CI/CD und Legacy-Migration aus Trimstein bei Bern.',
     pagesTitle: 'Seiten',
     contactTitle: 'Kontakt',
@@ -430,7 +435,8 @@ const de = {
     backLabel: '← Zurück',
     company: 'Plaintext GmbH',
     addressLines: ['Neuhusmatte 155', '3083 Trimstein', 'Schweiz'],
-    email: 'info@plaintext.ch',
+    email: 'hallo@plaintext.ch',
+    phone: '[Telefonnummer]',
     uid: 'CHE-488.786.867 HR/MWST',
     sections: [
       {
@@ -444,26 +450,7 @@ const de = {
       },
       {
         heading: 'Datenschutz',
-        body: [
-          'Gestützt auf Artikel 13 der schweizerischen Bundesverfassung und die datenschutzrechtlichen Bestimmungen des Bundes hat jede Person Anspruch auf Schutz ihrer Privatsphäre sowie auf Schutz vor Missbrauch ihrer persönlichen Daten. Die Plaintext GmbH hält diese Bestimmungen ein. Persönliche Daten werden streng vertraulich behandelt.',
-          'In enger Zusammenarbeit mit unseren Hosting-Providern bemühen wir uns, die Datenbanken so gut wie möglich vor fremden Zugriffen, Verlusten, Missbrauch oder vor Fälschung zu schützen.',
-          'Beim Zugriff auf unsere Webseiten werden folgende Daten in Logfiles gespeichert: IP-Adresse, Datum, Uhrzeit, Browser-Anfrage und allgemein übertragene Informationen zum Betriebssystem resp. Browser. Diese Nutzungsdaten bilden die Basis für statistische, anonyme Auswertungen, so dass Trends erkennbar sind, anhand derer die Plaintext GmbH ihr Angebot entsprechend verbessern kann.',
-        ],
-      },
-      {
-        heading: 'Personenbezogene Daten',
-        body: [
-          'Verantwortliche Stelle für die Erhebung, Verarbeitung und Nutzung Ihrer personenbezogenen Daten ist die Plaintext GmbH. Sofern Sie der Erhebung, Verarbeitung oder Nutzung Ihrer Daten nach Massgabe von Datenschutzbestimmungen insgesamt oder für einzelne Massnahmen widersprechen wollen, können Sie Ihren Widerspruch per E-Mail oder Brief an obenstehende Kontaktdaten senden.',
-          'Personenbezogene Daten sind Informationen, die dazu genutzt werden können, Ihre Identität zu erfahren. Darunter fallen Ihr Name, die Adresse, Postanschrift, Telefonnummer. Informationen, die nicht mit Ihrer Identität in Verbindung gebracht werden (wie zum Beispiel die Anzahl der Nutzer einer Website), gehören nicht dazu. Sie können unsere Website grundsätzlich ohne Offenlegung Ihrer Identität nutzen.',
-          'Bei der freiwilligen Kontaktaufnahme wird Ihre E-Mail-Adresse in eine separate Datenbank aufgenommen, welche nicht mit den anonymen Logfiles verknüpft wird. Sie haben jederzeit die Möglichkeit, Ihre Registrierung wieder rückgängig zu machen.',
-        ],
-      },
-      {
-        heading: 'Cookies',
-        body: [
-          'Auf unserer Website können Cookies zum Einsatz kommen, die für die Zeit Ihres Besuchs auf der Website gültig sind. Durch das Weitersurfen auf unserer Website erklären Sie sich mit der Nutzung von Cookies einverstanden.',
-          'Die meisten Browser sind so eingestellt, dass sie Cookies automatisch akzeptieren. Wenn Sie Cookies blockieren oder löschen wollen, können Sie diese Änderungen in den Browsereinstellungen vornehmen. Zur Verwaltung von Cookies ermöglichen Ihnen die meisten Browser, alle Cookies zu akzeptieren oder abzulehnen bzw. nur bestimmte Arten von Cookies zu akzeptieren.',
-        ],
+        body: ['Wie wir Personendaten bearbeiten, steht in der Datenschutzerklärung.'],
       },
       {
         heading: 'Copyright',
@@ -883,6 +870,7 @@ const en: typeof de = {
   footer: {
     impressum: 'Plaintext GmbH · CHE-488.786.867',
     imprintLabel: 'Imprint',
+    privacyLabel: 'Privacy',
     claim: 'Software architecture, CI/CD and legacy migration from Trimstein near Bern.',
     pagesTitle: 'Pages',
     contactTitle: 'Contact',
@@ -892,7 +880,8 @@ const en: typeof de = {
     backLabel: '← Back',
     company: 'Plaintext GmbH',
     addressLines: ['Neuhusmatte 155', '3083 Trimstein', 'Switzerland'],
-    email: 'info@plaintext.ch',
+    email: 'hallo@plaintext.ch',
+    phone: '[Telefonnummer]',
     uid: 'CHE-488.786.867 HR/MWST',
     sections: [
       {
@@ -906,26 +895,7 @@ const en: typeof de = {
       },
       {
         heading: 'Privacy',
-        body: [
-          'Based on Article 13 of the Swiss Federal Constitution and the Swiss federal data-protection legislation, every person is entitled to the protection of their privacy and to protection against misuse of their personal data. Plaintext GmbH respects these provisions. Personal data is treated in strict confidence.',
-          'In close cooperation with our hosting providers, we make every effort to protect databases against unauthorised access, loss, misuse or falsification.',
-          'When you access our pages, the following data is recorded in log files: IP address, date, time, browser request and general information about your operating system or browser. This usage data forms the basis of anonymous statistical analyses that allow us to identify trends and improve our service accordingly.',
-        ],
-      },
-      {
-        heading: 'Personal data',
-        body: [
-          'Plaintext GmbH is the entity responsible for the collection, processing and use of your personal data. If you wish to object to the collection, processing or use of your data, entirely or for individual measures, you may submit your objection by email or letter to the contact details above.',
-          'Personal data is information that can be used to identify you (name, address, postal address, telephone number). Information that cannot be associated with your identity (such as the total number of users of a website) is excluded. You may, in principle, use our website without disclosing your identity.',
-          'When you contact us voluntarily, your email address is added to a separate database that is not linked to the anonymous log files. You may revoke your registration at any time.',
-        ],
-      },
-      {
-        heading: 'Cookies',
-        body: [
-          'Our site may use cookies that are valid for the duration of your visit. By continuing to browse, you consent to the use of cookies.',
-          'Most browsers are configured to accept cookies automatically. If you want to block or delete cookies, you can do so via your browser settings. Most browsers let you accept or reject all cookies, or accept only specific types of cookies.',
-        ],
+        body: ['How we process personal data is described in the privacy policy.'],
       },
       {
         heading: 'Copyright',
