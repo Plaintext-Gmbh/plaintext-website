@@ -436,7 +436,6 @@ const de = {
     company: 'Plaintext GmbH',
     addressLines: ['Neuhusmatte 155', '3083 Trimstein', 'Schweiz'],
     email: 'hallo@plaintext.ch',
-    phone: '[Telefonnummer]',
     uid: 'CHE-488.786.867 HR/MWST',
     sections: [
       {
@@ -881,7 +880,6 @@ const en: typeof de = {
     company: 'Plaintext GmbH',
     addressLines: ['Neuhusmatte 155', '3083 Trimstein', 'Switzerland'],
     email: 'hallo@plaintext.ch',
-    phone: '[Telefonnummer]',
     uid: 'CHE-488.786.867 HR/MWST',
     sections: [
       {

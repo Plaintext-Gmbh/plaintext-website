@@ -6,7 +6,7 @@ import Footer from '../../../components/Footer.astro';
 import { legal } from '../../../i18n/legal';
 
 const lang = 'en' as const;
-const text = legal.sprachePrivacy[lang];
+const text = legal.sprachePrivacy[lang]!;
 ---
 
 <Layout lang={lang} page="sprachePrivacy" title={`${text.title} · Plaintext GmbH`}>

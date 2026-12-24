@@ -8,8 +8,11 @@ interface Props {
   page?: Page;
   title?: string;
   description?: string;
+  /** Karte 3193: Seite in einer Sprache ausserhalb de/en (Konto fr/it): html lang und eigener Pfad. */
+  contentLang?: string;
+  path?: string;
 }
-const { lang, page = 'home' } = Astro.props;
+const { lang, page = 'home', contentLang, path } = Astro.props;
 const s = t(lang);
 const title = Astro.props.title ?? s.meta.title;
 const description = Astro.props.description ?? s.meta.description;
@@ -18,8 +21,8 @@ const base = import.meta.env.BASE_URL;
 const site = 'https://plaintext.ch/';
 // hreflang verlangt absolute URLs.
 const otherHref = `${site}${routes[page][otherLang]}`;
-const selfHref = `${site}${routes[page][lang]}`;
-const canonical = `${site}${routes[page][lang]}`;
+const selfHref = `${site}${path ?? routes[page][lang]}`;
+const canonical = selfHref;
 const ogImage = `${site}og-image.png`;
 
 // Structured data so search engines understand who we are and what we offer.
@@ -52,7 +55,7 @@ const ld = {
 ---
 
 <!doctype html>
-<html lang={s.htmlLang}>
+<html lang={contentLang ?? s.htmlLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -72,7 +75,7 @@ const ld = {
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href={`${base}projectmind-icon.svg`} />
     <script type="application/ld+json" set:html={JSON.stringify(ld)} />
-    <link rel="alternate" hreflang={lang} href={selfHref} />
+    <link rel="alternate" hreflang={contentLang ?? lang} href={selfHref} />
     <link rel="alternate" hreflang={otherLang} href={otherHref} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

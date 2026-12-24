@@ -1,12 +1,12 @@
 // Karte 3193: Rechtstexte (Datenschutzerklärungen) für plaintext.ch, app, Plaintext-Konto und die App «Plaintext Sprache».
-// Entwurf: Platzhalter in eckigen Klammern vor der Aufschaltung ersetzen. Quelle: Nextcloud /Projekte/plaintext/legal.
+// Konto zusätzlich fr/it (Login-Thema in vier Sprachen). Keycloak-Fristen gemessen 25.12.2026 (Realm plaintext). Quelle: Nextcloud /Projekte/plaintext/legal.
 export type LegalBlock = { h2?: string; p?: string; ul?: string[]; table?: { head: string[]; rows: string[][] } };
 export type LegalText = { title: string; label: string; stand: string; blocks: LegalBlock[] };
-export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
+export const legal: Record<string, Partial<Record<'de' | 'en' | 'fr' | 'it', LegalText>>> = {
   "privacy": {
     "de": {
       "title": "Datenschutzerklärung",
-      "stand": "Stand [Datum der Aufschaltung] · gilt für plaintext.ch",
+      "stand": "Stand Dezember 2026 · gilt für plaintext.ch",
       "blocks": [
         {
           "h2": "1. Wer ist verantwortlich?"
@@ -55,7 +55,7 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
           "h2": "2a. Kunden, Lieferanten und Geschäftspartner"
         },
         {
-          "p": "Arbeiten wir für Sie oder Sie für uns, bearbeiten wir die Daten, die dafür nötig sind: Kontaktdaten (Name, Firma, Funktion, Adresse, E-Mail, Telefon), Verträge, Offerten, Rechnungen und Zahlungen, Korrespondenz (E-Mails, Briefe, Gesprächsnotizen), erfasste Arbeitszeiten und Projektunterlagen. Zweck: Vertrag erfüllen, Rechnung stellen, Buchhaltung, Kontakt halten. Grundlage: Vertrag oder Vertragsanbahnung, gesetzliche Pflichten, berechtigtes Interesse an der Pflege von Geschäftsbeziehungen. Diese Daten liegen in unserer internen Arbeitsplattform (app.plaintext.ch, Server in der Schweiz) und in unserer Buchhaltung. Für unsere Arbeit setzen wir KI-Werkzeuge ein: [KI-Dienste: vor der Aufschaltung messen]. Personendaten unserer Kunden geben wir an solche Dienste nur weiter, soweit der Auftrag es verlangt, und nie zum Training. Aufbewahrung: während der Geschäftsbeziehung und so lange, wie gesetzliche Pflichten es verlangen (Geschäftsunterlagen 10 Jahre, OR Art. 958f)."
+          "p": "Arbeiten wir für Sie oder Sie für uns, bearbeiten wir die Daten, die dafür nötig sind: Kontaktdaten (Name, Firma, Funktion, Adresse, E-Mail, Telefon), Verträge, Offerten, Rechnungen und Zahlungen, Korrespondenz (E-Mails, Briefe, Gesprächsnotizen), erfasste Arbeitszeiten und Projektunterlagen. Zweck: Vertrag erfüllen, Rechnung stellen, Buchhaltung, Kontakt halten. Grundlage: Vertrag oder Vertragsanbahnung, gesetzliche Pflichten, berechtigtes Interesse an der Pflege von Geschäftsbeziehungen. Diese Daten liegen in unserer internen Arbeitsplattform (app.plaintext.ch, Server in der Schweiz) und in unserer Buchhaltung. Für unsere Arbeit setzen wir KI-Werkzeuge ein: Anthropic PBC (USA) mit Claude, über die Programmierschnittstelle und als Connector unserer Arbeitsplattform (Model Context Protocol); Anthropic verarbeitet die Eingaben nach eigenen Angaben nicht zum Training. Personendaten unserer Kunden geben wir an solche Dienste nur weiter, soweit der Auftrag es verlangt, und nie zum Training. Aufbewahrung: während der Geschäftsbeziehung und so lange, wie gesetzliche Pflichten es verlangen (Geschäftsunterlagen 10 Jahre, OR Art. 958f)."
         },
         {
           "h2": "3. Quellcode, den Sie uns schicken"
@@ -108,7 +108,7 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
     },
     "en": {
       "title": "Privacy policy",
-      "stand": "Version [Datum der Aufschaltung] · applies to plaintext.ch",
+      "stand": "Version December 2026 · applies to plaintext.ch",
       "blocks": [
         {
           "h2": "1. Who is responsible?"
@@ -157,7 +157,7 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
           "h2": "2a. Customers, suppliers and business partners"
         },
         {
-          "p": "If we work for you or you for us, we process the data needed for that: contact details (name, company, role, address, e-mail, phone), contracts, quotes, invoices and payments, correspondence (e-mails, letters, meeting notes), recorded working hours and project documents. Purpose: perform the contract, invoice, accounting, keep in touch. Basis: contract or pre-contractual steps, legal obligations, legitimate interest in maintaining business relationships. This data is kept on our internal work platform (app.plaintext.ch, servers in Switzerland) and in our accounting. We use AI tools for our work: [AI services: measure before publishing]. We pass personal data of our customers to such services only as far as the engagement requires, and never for training. Retention: for the duration of the business relationship and as long as legal obligations require (business records 10 years, Art. 958f CO)."
+          "p": "If we work for you or you for us, we process the data needed for that: contact details (name, company, role, address, e-mail, phone), contracts, quotes, invoices and payments, correspondence (e-mails, letters, meeting notes), recorded working hours and project documents. Purpose: perform the contract, invoice, accounting, keep in touch. Basis: contract or pre-contractual steps, legal obligations, legitimate interest in maintaining business relationships. This data is kept on our internal work platform (app.plaintext.ch, servers in Switzerland) and in our accounting. We use AI tools for our work: Anthropic PBC (USA) with Claude, via the programming interface and as a connector of our work platform (Model Context Protocol); according to its own information Anthropic does not use the input for training. We pass personal data of our customers to such services only as far as the engagement requires, and never for training. Retention: for the duration of the business relationship and as long as legal obligations require (business records 10 years, Art. 958f CO)."
         },
         {
           "h2": "3. Source code you send us"
@@ -212,7 +212,7 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
   "appPrivacy": {
     "de": {
       "title": "Datenschutzerklärung",
-      "stand": "Stand [Datum der Aufschaltung]",
+      "stand": "Stand Dezember 2026",
       "blocks": [
         {
           "h2": "1. Verantwortlich"
@@ -255,7 +255,7 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
     },
     "en": {
       "title": "Privacy policy",
-      "stand": "Version [Datum der Aufschaltung]",
+      "stand": "Version December 2026",
       "blocks": [
         {
           "h2": "1. Responsible"
@@ -300,50 +300,56 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
   "accountPrivacy": {
     "de": {
       "title": "Datenschutzerklärung Plaintext-Konto",
-      "stand": "Stand [Datum der Aufschaltung]",
+      "stand": "Stand Dezember 2026",
       "blocks": [
         {
-          "h2": "1. Wer ist verantwortlich? Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Schweiz, UID CHE-488.786.867. Kontakt"
+          "h2": "1. Wer ist verantwortlich?"
         },
         {
-          "p": "hallo@plaintext.ch. <a href=\"/impressum/\">Impressum</a>. 2. Was das Plaintext-Konto ist. Mit einem Plaintext-Konto melden Sie sich bei unseren Diensten an (zum Beispiel Plaintext Präsentationen, Plaintext Shorts, Plaintext Module, Plaintext App). Der Anmeldedienst läuft auf unseren eigenen Servern in der Schweiz. Welche Daten der einzelne Dienst darüber hinaus bearbeitet, steht in seiner Datenschutzerklärung."
+          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Schweiz, UID CHE-488.786.867. Kontakt: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/impressum/\">Impressum</a>."
         },
         {
-          "h2": "3. Welche Daten wir bearbeiten. Konto"
+          "h2": "2. Was das Plaintext-Konto ist"
         },
         {
-          "p": "E-Mail-Adresse, Benutzername, Name, Passwort (nur als Hash), Sprache. Bei Anmeldung mit GitHub, Google oder Microsoft: E-Mail-Adresse, Name und eine Kennung des Anbieters; der Anbieter erfährt, dass Sie sich bei uns anmelden. Anmeldeprotokoll: Zeitpunkt, IP-Adresse, Dienst, Erfolg oder Fehler; für Sicherheit und Missbrauchserkennung (berechtigtes Interesse). Zweck: Anmeldung, Passwort zurücksetzen, Schutz des Kontos. Grundlage: Vertrag mit dem jeweiligen Dienst."
+          "p": "Mit einem Plaintext-Konto melden Sie sich bei unseren Diensten an (zum Beispiel Plaintext Präsentationen, Plaintext Shorts, Plaintext Module, Plaintext App). Der Anmeldedienst läuft auf unseren eigenen Servern in der Schweiz. Welche Daten der einzelne Dienst darüber hinaus bearbeitet, steht in seiner Datenschutzerklärung."
         },
         {
-          "h2": "4. Wo die Daten liegen und wer sie erhält. Server der Plaintext GmbH in der Schweiz, Datensicherungen ebenfalls in der Schweiz. Cloudflare, Inc. (USA) leitet die Verbindung weiter und schützt vor Angriffen; dabei sieht Cloudflare die übertragenen Daten und Ihre IP-Adresse (Zertifizierung wie oben). Hostpoint AG (Schweiz) versendet unsere E-Mails. GitHub, Google, Microsoft"
+          "h2": "3. Welche Daten wir bearbeiten"
         },
         {
-          "p": "nur wenn Sie sich mit einem dieser Konten anmelden. Behörden: nur wenn wir gesetzlich dazu verpflichtet sind."
+          "p": "Konto: E-Mail-Adresse, Benutzername, Name, Passwort (nur als Hash), Sprache. Bei Anmeldung mit GitHub, Google oder Microsoft: E-Mail-Adresse, Name und eine Kennung des Anbieters; der Anbieter erfährt, dass Sie sich bei uns anmelden. Anmeldeprotokoll: Zeitpunkt, IP-Adresse, Dienst, Erfolg oder Fehler, für Sicherheit und Missbrauchserkennung (berechtigtes Interesse). Zweck: Anmeldung, Passwort zurücksetzen, Schutz des Kontos. Grundlage: Vertrag mit dem jeweiligen Dienst."
         },
         {
-          "h2": "5. Cookies. Nur technisch nötige"
+          "h2": "4. Wo die Daten liegen und wer sie erhält"
         },
         {
-          "p": "die Anmeldesitzung (Keycloak-Sitzungs-Cookies, gültig bis zur Abmeldung oder höchstens [Frist: Keycloak-Realm messen]), der Schutz gegen gefälschte Formulare und Ihre Wahl der Farbe und von hell oder dunkel (ein Jahr). Keine Werbe- oder Analyse-Cookies, darum keine Einwilligung."
+          "p": "Server der Plaintext GmbH in der Schweiz, Datensicherungen ebenfalls in der Schweiz. Cloudflare, Inc. (USA) leitet die Verbindung weiter und schützt vor Angriffen; dabei sieht Cloudflare die übertragenen Daten und Ihre IP-Adresse (Cloudflare ist nach eigenen Angaben unter dem Swiss-U.S. Data Privacy Framework zertifiziert). Hostpoint AG (Schweiz) versendet unsere E-Mails. GitHub, Google, Microsoft: nur wenn Sie sich mit einem dieser Konten anmelden. Behörden: nur wenn wir gesetzlich dazu verpflichtet sind."
         },
         {
-          "h2": "6. Wie lange. Konto"
+          "h2": "5. Cookies"
         },
         {
-          "p": "solange Sie einen unserer Dienste nutzen. Das Plaintext-Konto löschen wir auf Ihre Anfrage an hallo@plaintext.ch; die Löschung in einem einzelnen Dienst löscht das Plaintext-Konto nicht. Anmeldeprotokoll: [Frist: Keycloak-Realm messen]."
+          "p": "Nur technisch nötige: die Anmeldesitzung (Keycloak-Sitzungs-Cookies, gültig bis zur Abmeldung, höchstens 10 Stunden und nach 30 Minuten ohne Aktivität kürzer), der Schutz gegen gefälschte Formulare und Ihre Wahl der Farbe und von hell oder dunkel (ein Jahr). Keine Werbe- oder Analyse-Cookies, darum keine Einwilligung."
         },
         {
-          "h2": "7. Ihre Rechte. Wie in den Erklärungen der Dienste"
+          "h2": "6. Wie lange"
         },
         {
-          "p": "Auskunft, Berichtigung, Löschung, Datenherausgabe an hallo@plaintext.ch, Beschwerde beim EDÖB."
+          "p": "Konto: solange Sie einen unserer Dienste nutzen. Das Plaintext-Konto löschen wir auf Ihre Anfrage an <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>; die Löschung in einem einzelnen Dienst löscht das Plaintext-Konto nicht. Anmeldeprotokoll: 10 Tage."
+        },
+        {
+          "h2": "7. Ihre Rechte"
+        },
+        {
+          "p": "Wie in den Erklärungen der Dienste: Auskunft, Berichtigung, Löschung, Datenherausgabe an <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>, Beschwerde beim EDÖB."
         }
       ],
       "label": "gilt für login.plaintext.ch"
     },
     "en": {
       "title": "Privacy policy Plaintext account",
-      "stand": "Version [Datum der Aufschaltung]",
+      "stand": "Version December 2026",
       "blocks": [
         {
           "h2": "1. Who is responsible?"
@@ -373,13 +379,13 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
           "h2": "5. Cookies"
         },
         {
-          "p": "Technically necessary only: the sign-in session (until sign-out or at most [period: measure in Keycloak realm]), protection against forged forms, and your choice of colour and light or dark (one year). No advertising or analytics cookies, hence no consent request."
+          "p": "Technically necessary only: the sign-in session (until sign-out, at most 10 hours and shorter after 30 minutes without activity), protection against forged forms, and your choice of colour and light or dark (one year). No advertising or analytics cookies, hence no consent request."
         },
         {
           "h2": "6. How long"
         },
         {
-          "p": "Account: as long as you use one of our services. We delete the Plaintext account on your request to hallo@plaintext.ch; deleting your account in a single service does not delete the Plaintext account. Sign-in log: [period: measure in Keycloak realm]."
+          "p": "Account: as long as you use one of our services. We delete the Plaintext account on your request to hallo@plaintext.ch; deleting your account in a single service does not delete the Plaintext account. Sign-in log: 10 days."
         },
         {
           "h2": "7. Your rights"
@@ -389,12 +395,110 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
         }
       ],
       "label": "applies to login.plaintext.ch"
+    },
+    "fr": {
+      "title": "Déclaration de protection des données du compte Plaintext",
+      "label": "valable pour login.plaintext.ch",
+      "stand": "État décembre 2026",
+      "blocks": [
+        {
+          "h2": "1. Qui est responsable?"
+        },
+        {
+          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Suisse, IDE CHE-488.786.867. Contact: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/impressum/\">Impressum</a>."
+        },
+        {
+          "h2": "2. Ce qu’est le compte Plaintext"
+        },
+        {
+          "p": "Avec un compte Plaintext, vous vous connectez à nos services (par exemple Plaintext Présentations, Plaintext Shorts, Plaintext Modules, Plaintext App). Le service de connexion fonctionne sur nos propres serveurs en Suisse. Les données que chaque service traite en plus figurent dans sa propre déclaration de protection des données."
+        },
+        {
+          "h2": "3. Quelles données nous traitons"
+        },
+        {
+          "p": "Compte: adresse e-mail, nom d’utilisateur, nom, mot de passe (uniquement sous forme de hachage), langue. En cas de connexion avec GitHub, Google ou Microsoft: adresse e-mail, nom et un identifiant du fournisseur; le fournisseur apprend que vous vous connectez chez nous. Journal des connexions: moment, adresse IP, service, succès ou erreur, pour la sécurité et la détection des abus (intérêt légitime). But: connexion, réinitialisation du mot de passe, protection du compte. Base: le contrat avec le service concerné."
+        },
+        {
+          "h2": "4. Où se trouvent les données et qui les reçoit"
+        },
+        {
+          "p": "Serveurs de Plaintext GmbH en Suisse, sauvegardes également en Suisse. Cloudflare, Inc. (États-Unis) achemine la connexion et protège contre les attaques; Cloudflare voit ainsi les données transmises et votre adresse IP (selon ses propres indications, Cloudflare est certifiée sous le Swiss-U.S. Data Privacy Framework). Hostpoint AG (Suisse) envoie nos e-mails. GitHub, Google, Microsoft: uniquement si vous vous connectez avec l’un de ces comptes. Autorités: uniquement si la loi nous y oblige."
+        },
+        {
+          "h2": "5. Cookies"
+        },
+        {
+          "p": "Uniquement les cookies techniquement nécessaires: la session de connexion (cookies de session Keycloak, valables jusqu’à la déconnexion, au plus 10 heures et moins après 30 minutes sans activité), la protection contre les formulaires falsifiés et votre choix de couleur et de mode clair ou sombre (un an). Pas de cookies publicitaires ni d’analyse, donc pas de consentement demandé."
+        },
+        {
+          "h2": "6. Combien de temps"
+        },
+        {
+          "p": "Compte: tant que vous utilisez l’un de nos services. Nous supprimons le compte Plaintext sur votre demande à <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>; la suppression dans un seul service ne supprime pas le compte Plaintext. Journal des connexions: 10 jours."
+        },
+        {
+          "h2": "7. Vos droits"
+        },
+        {
+          "p": "Comme dans les déclarations des services: accès, rectification, effacement, remise des données à <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>, plainte auprès du PFPDT."
+        }
+      ]
+    },
+    "it": {
+      "title": "Informativa sulla protezione dei dati dell’account Plaintext",
+      "label": "vale per login.plaintext.ch",
+      "stand": "Stato dicembre 2026",
+      "blocks": [
+        {
+          "h2": "1. Chi è responsabile?"
+        },
+        {
+          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Svizzera, IDI CHE-488.786.867. Contatto: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/impressum/\">Impressum</a>."
+        },
+        {
+          "h2": "2. Che cos’è l’account Plaintext"
+        },
+        {
+          "p": "Con un account Plaintext accedete ai nostri servizi (per esempio Plaintext Presentazioni, Plaintext Shorts, Plaintext Moduli, Plaintext App). Il servizio di accesso funziona sui nostri server in Svizzera. Quali dati il singolo servizio tratta in aggiunta è indicato nella sua informativa sulla protezione dei dati."
+        },
+        {
+          "h2": "3. Quali dati trattiamo"
+        },
+        {
+          "p": "Account: indirizzo e-mail, nome utente, nome, password (solo come hash), lingua. In caso di accesso con GitHub, Google o Microsoft: indirizzo e-mail, nome e un identificativo del fornitore; il fornitore viene a sapere che accedete da noi. Registro degli accessi: momento, indirizzo IP, servizio, esito positivo o errore, per la sicurezza e il riconoscimento di abusi (interesse legittimo). Scopo: accesso, reimpostazione della password, protezione dell’account. Base: il contratto con il rispettivo servizio."
+        },
+        {
+          "h2": "4. Dove si trovano i dati e chi li riceve"
+        },
+        {
+          "p": "Server della Plaintext GmbH in Svizzera, copie di sicurezza anch’esse in Svizzera. Cloudflare, Inc. (USA) inoltra la connessione e protegge dagli attacchi; Cloudflare vede così i dati trasmessi e il vostro indirizzo IP (secondo le proprie indicazioni Cloudflare è certificata nel quadro dello Swiss-U.S. Data Privacy Framework). Hostpoint AG (Svizzera) invia le nostre e-mail. GitHub, Google, Microsoft: solo se accedete con uno di questi account. Autorità: solo se la legge ci obbliga."
+        },
+        {
+          "h2": "5. Cookie"
+        },
+        {
+          "p": "Solo quelli tecnicamente necessari: la sessione di accesso (cookie di sessione Keycloak, validi fino alla disconnessione, al massimo 10 ore e meno dopo 30 minuti senza attività), la protezione contro moduli falsificati e la vostra scelta del colore e della modalità chiara o scura (un anno). Nessun cookie pubblicitario o di analisi, quindi nessun consenso richiesto."
+        },
+        {
+          "h2": "6. Per quanto tempo"
+        },
+        {
+          "p": "Account: finché usate uno dei nostri servizi. Cancelliamo l’account Plaintext su vostra richiesta a <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>; la cancellazione in un singolo servizio non cancella l’account Plaintext. Registro degli accessi: 10 giorni."
+        },
+        {
+          "h2": "7. I vostri diritti"
+        },
+        {
+          "p": "Come nelle informative dei servizi: accesso, rettifica, cancellazione, consegna dei dati a <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>, reclamo presso l’IFPDT."
+        }
+      ]
     }
   },
   "sprachePrivacy": {
     "de": {
       "title": "Datenschutz App «Plaintext Sprache»",
-      "stand": "Stand [Datum der Aufschaltung]",
+      "stand": "Stand Dezember 2026",
       "blocks": [
         {
           "h2": "1. Anbieterin"
@@ -437,7 +541,7 @@ export const legal: Record<string, Record<'de' | 'en', LegalText>> = {
     },
     "en": {
       "title": "Privacy for the «Plaintext Sprache» app",
-      "stand": "Version [Datum der Aufschaltung]",
+      "stand": "Version December 2026",
       "blocks": [
         {
           "h2": "1. Provider"
