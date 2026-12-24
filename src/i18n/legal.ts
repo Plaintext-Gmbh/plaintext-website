@@ -399,7 +399,7 @@ export const legal: Record<string, Partial<Record<'de' | 'en' | 'fr' | 'it', Leg
     "fr": {
       "title": "Déclaration de protection des données du compte Plaintext",
       "label": "valable pour login.plaintext.ch",
-      "stand": "État décembre 2026",
+      "stand": "État: décembre 2026",
       "blocks": [
         {
           "h2": "1. Qui est responsable?"
@@ -448,7 +448,7 @@ export const legal: Record<string, Partial<Record<'de' | 'en' | 'fr' | 'it', Leg
     "it": {
       "title": "Informativa sulla protezione dei dati dell’account Plaintext",
       "label": "vale per login.plaintext.ch",
-      "stand": "Stato dicembre 2026",
+      "stand": "Stato: dicembre 2026",
       "blocks": [
         {
           "h2": "1. Chi è responsabile?"
