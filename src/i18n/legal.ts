@@ -405,7 +405,7 @@ export const legal: Record<string, Partial<Record<'de' | 'en' | 'fr' | 'it', Leg
           "h2": "1. Qui est responsable?"
         },
         {
-          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Suisse, IDE CHE-488.786.867. Contact: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/impressum/\">Impressum</a>."
+          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Suisse, IDE CHE-488.786.867. Contact: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/en/imprint/\">Impressum</a>."
         },
         {
           "h2": "2. Ce qu’est le compte Plaintext"
@@ -454,7 +454,7 @@ export const legal: Record<string, Partial<Record<'de' | 'en' | 'fr' | 'it', Leg
           "h2": "1. Chi è responsabile?"
         },
         {
-          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Svizzera, IDI CHE-488.786.867. Contatto: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/impressum/\">Impressum</a>."
+          "p": "Plaintext GmbH, Neuhusmatte 155, 3083 Trimstein, Svizzera, IDI CHE-488.786.867. Contatto: <a href=\"mailto:hallo@plaintext.ch\">hallo@plaintext.ch</a>. <a href=\"/en/imprint/\">Impressum</a>."
         },
         {
           "h2": "2. Che cos’è l’account Plaintext"
