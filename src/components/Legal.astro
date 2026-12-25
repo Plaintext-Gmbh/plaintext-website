@@ -1,0 +1,37 @@
+---
+// Karte 3193: Rechtstext aus src/i18n/legal.ts (Absätze, Listen, Tabellen); Inline-HTML stammt aus eigenen Texten.
+import type { LegalText } from '../i18n/legal';
+import Hero from './Hero.astro';
+
+interface Props {
+  text: LegalText;
+  /** Andere Sprachfassungen dieses Textes, z. B. [{ code: 'fr', href: '/fr/konto/datenschutz/' }]. */
+  alternates?: { code: string; href: string }[];
+}
+const { text, alternates = [] } = Astro.props;
+---
+
+<Hero title={text.title} label={text.label} facts={[text.stand]} />
+
+<div class="wrap py-16 md:py-24">
+  <div class="max-w-3xl mx-auto space-y-4 text-ink-700 leading-relaxed">
+    {alternates.length > 0 && (
+      <p class="text-sm uppercase tracking-wide">{alternates.map((a) => <a class="mr-4" href={a.href} hreflang={a.code}>{a.code}</a>)}</p>
+    )}
+    {text.blocks.map((b) => (
+      <>
+        {b.h2 && <h2 class="text-2xl font-semibold tracking-tight mt-12 mb-4">{b.h2}</h2>}
+        {b.p && <p set:html={b.p} />}
+        {b.ul && <ul class="list-disc pl-6 space-y-2">{b.ul.map((li) => <li set:html={li} />)}</ul>}
+        {b.table && (
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm border-collapse">
+              <thead><tr>{b.table.head.map((h) => <th class="text-left border-b py-2 pr-4">{h}</th>)}</tr></thead>
+              <tbody>{b.table.rows.map((r) => <tr>{r.map((c) => <td class="align-top border-b py-2 pr-4" set:html={c} />)}</tr>)}</tbody>
+            </table>
+          </div>
+        )}
+      </>
+    ))}
+  </div>
+</div>

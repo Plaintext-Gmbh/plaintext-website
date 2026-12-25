@@ -1,0 +1,16 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Legal from '../../components/Legal.astro';
+import Footer from '../../components/Footer.astro';
+import { legal } from '../../i18n/legal';
+
+const lang = 'en' as const;
+const text = legal.privacy[lang]!;
+---
+
+<Layout lang={lang} page="privacy" title={`${text.title} · Plaintext GmbH`}>
+  <Nav lang={lang} page="privacy" />
+  <main><Legal text={text} /></main>
+  <Footer lang={lang} />
+</Layout>

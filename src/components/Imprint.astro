@@ -1,6 +1,6 @@
 ---
 import type { Lang } from '../i18n/strings';
-import { t } from '../i18n/strings';
+import { t, routes } from '../i18n/strings';
 import Hero from './Hero.astro';
 
 interface Props {
@@ -23,6 +23,9 @@ const s = t(lang).imprint;
         <h2 class="text-2xl font-semibold tracking-tight mb-4">{section.heading}</h2>
         <div class="space-y-4 text-ink-700 leading-relaxed">
           {section.body.map((p) => <p>{p}</p>)}
+          {section.heading === (lang === 'de' ? 'Datenschutz' : 'Privacy') && (
+            <p><a class="link-arrow" href={`${import.meta.env.BASE_URL}${routes.privacy[lang]}`}>{lang === 'de' ? 'Zur Datenschutzerklärung' : 'Read the privacy policy'}</a></p>
+          )}
         </div>
       </section>
     ))}

@@ -1,0 +1,22 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Nav from '../../../components/Nav.astro';
+import Legal from '../../../components/Legal.astro';
+import Footer from '../../../components/Footer.astro';
+import { legal } from '../../../i18n/legal';
+
+const lang = 'en' as const;
+const text = legal.accountPrivacy[lang]!;
+const alternates = [
+  { code: 'de', href: '/konto/datenschutz/' },
+  { code: 'en', href: '/en/account/privacy/' },
+  { code: 'fr', href: '/fr/konto/datenschutz/' },
+  { code: 'it', href: '/it/konto/datenschutz/' },
+];
+---
+
+<Layout lang={lang} page="accountPrivacy" title={`${text.title} · Plaintext GmbH`}>
+  <Nav lang={lang} page="accountPrivacy" />
+  <main><Legal text={text} alternates={alternates} /></main>
+  <Footer lang={lang} />
+</Layout>
