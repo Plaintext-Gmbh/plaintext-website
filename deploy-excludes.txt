@@ -12,3 +12,5 @@ privat*
 42.png
 logo.png
 integration/
+# Von Hand abgelegte Seiten, nicht Teil des Builds
+verschiedenes/
